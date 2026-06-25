@@ -901,6 +901,14 @@
 </nav>
 
 <script>
+  // Site Protection
+document.addEventListener('contextmenu', e => e.preventDefault());
+document.addEventListener('keydown', e => {
+  if (e.ctrlKey && (e.key === 's' || e.key === 'u' || e.key === 'i')) {
+    e.preventDefault();
+  }
+});
+
   const overlay = document.getElementById('modalOverlay');
   const dashboardApp = document.getElementById('dashboardApp');
   const closeBtn = document.getElementById('closeModal');

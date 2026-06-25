@@ -342,8 +342,44 @@ body{
     </button>
 
 </div>
+<!-- Welcome Modal -->
+<div id="welcomeModal" class="modal-overlay">
+
+    <div class="modal-box">
+
+        <button class="close-modal" onclick="closeWelcomeModal()">
+            X
+        </button>
+
+        <div class="modal-logo">
+            <img src="./images/logo.png" class="logo">
+        </div>
+
+        <h2>PAYMENT NOTICE:</h2>
+
+        <p>
+            Please avoid using OPAY for this transaction, 
+            as it may delay confirmation, VELORA supports Palmpay, 
+            Moniepoint, POS transfers, and all major banks except OPAY
+        </p>
+
+        <button class="thank-you-btn" onclick="closeWelcomeModal()">
+            Understood
+        </button>
+
+    </div>
+
+</div>
+
 
 <script>
+// Welcome Modal
+
+function closeWelcomeModal(){
+    document
+        .getElementById('welcomeModal')
+        .classList.add('hidden');
+}
 
 // Copy Account Number
 function copyAccount() {
